@@ -1,5 +1,5 @@
 // valid palindrom 
-
+ 
 class Solution {
     // Check whether character is alphabet or digit
     bool valid(char ch) {
